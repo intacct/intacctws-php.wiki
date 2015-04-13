@@ -146,11 +146,3 @@ if(!$create = api_post::otherMethod($xml, $session)){
 }`
 
 In general though, the library will help you avoid writing XML and also ensure that your requests are properly constructed. It doesn’t hurt that it also returns results in easy-to-navigate arrays.
-
-Now that you have a session object, you can all any of the methods for interacting with records.  For example, if you want to retrieve a GLACCOUNT object you would call this code:
-
-`$glAcctObj = api_post::readByName('glaccount', '1001', 'RECORDNO,TITLE,NORMALBALANCE', $sess);`
-`var_export($glAcctObj);`
-
-This code would result in something like this:
-``array ( 'RECORDNO' => '127', 'TITLE' => 'First Republic Cash', 'NORMALBALANCE' => 'debit', )``
