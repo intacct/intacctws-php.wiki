@@ -1,7 +1,7 @@
 # Introduction
 intacctws-php is a set of php classes that "wrap" the Intacct API for invocation over Web Services.  The objective of these classes is to unburden developers from dealing with the mechanics of communicating with Intacct and from generating and reading Intacct XML documents.  By including these classes in your integration project, you should be able to interact with Intacct using a few simple methods.
 # The Basic Mechanics
-The two classes you really care about are api_session and api_post.  To talk to Intacct, you must first instantiate an api_session object and call one of the two connection methods: connectCredentials and connectSessionId.
+The two classes you really care about are api_session and api_post.  To talk to Intacct, you must first instantiate an api_session object and call one of the two connection methods: connectCredentials or connectSessionId.
 
 `include_once('api_session.php');`
 `include_once('api_post.php');`
